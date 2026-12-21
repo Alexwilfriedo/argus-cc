@@ -12,7 +12,7 @@
       "name": "argus",
       "source": "./",
       "description": "Agent QA pour audits et tests de non-régression web, Android et iOS. Conçoit les cas limites et contradictions métier, exécute Playwright ou Maestro et remet un rapport PDF avec les résultats et les preuves.",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": {
         "name": "Alex Wilfried OUATTARA"
       }
