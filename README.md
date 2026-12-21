@@ -16,6 +16,14 @@ Demander à Argus de tester un binaire local, par exemple « Vérifie le refus d
 
 [Guide Maestro](skills/argus/references/mobile.md) · [Génération du PDF](skills/argus/references/pdf.md)
 
+## Campagne suivie et tableau de bord local
+
+Demander par exemple « Explore l’application de recette, montre-moi ton plan, puis teste les formulaires ». Argus explore sans rien modifier, présente son plan avant d’exécuter, puis tient à jour un tableau de bord local : progression, couverture par fonction et par rôle, un lien stable par cas, la vidéo de chaque test exécuté, les captures de chaque problème, les tentatives et les durées. Six états sont distingués (prévu, en cours, réussi, échoué, bloqué, non exécuté) et un succès sans vidéo lisible n’est jamais affiché en vert. Le dossier de campagne reste sur la machine, ignoré par Git.
+
+[Parcours de campagne](skills/argus/references/campaign.md)
+
+Le tableau de bord embarque la police JetBrains Mono, distribuée sous licence SIL Open Font License 1.1 (`skills/argus/assets/dashboard/JetBrainsMono-OFL.txt`).
+
 ## Installation
 
 ### Option A — Plugin (recommandé)
@@ -71,7 +79,10 @@ skills/argus/
   ├── SKILL.md                 # orchestrateur interactif
   ├── references/              # méthodologie, mode démo, format de rapport
   ├── scripts/install.sh       # copie idempotente du scaffold
+  ├── scripts/campaign.py      # plan, tentatives et états d’une campagne
+  ├── scripts/forms.py         # scénarios de formulaires dérivés de l’inventaire
+  ├── scripts/dashboard.py     # tableau de bord local de la campagne
   └── assets/scaffold/         # le harness @playwright/test réel
 ```
 
-*Plugin perso · v1.0.0 · MIT*
+*Plugin perso · v1.2.0 · MIT*
