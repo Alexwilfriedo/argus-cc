@@ -85,4 +85,4 @@ skills/argus/
   └── assets/scaffold/         # le harness @playwright/test réel
 ```
 
-*Plugin perso · v1.2.1 · MIT*
+*Plugin perso · v1.2.2 · MIT*
